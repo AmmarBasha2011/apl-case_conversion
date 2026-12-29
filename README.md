@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة case_conversion للغة APL
 
 مكتبة case_conversion للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `case_conversion`.
